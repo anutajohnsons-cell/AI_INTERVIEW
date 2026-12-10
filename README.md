@@ -131,65 +131,6 @@ After completing an interview, the platform provides an AI-generated feedback re
 
 The feedback is displayed through a dedicated feedback page.
 
-📁 Project Structure
-
-AI_Interview/
-│
-├── client/
-│   ├── public/
-│   ├── src/
-│   │   ├── components/
-│   │   │   ├── AudioPlayer/
-│   │   │   ├── CodeEditor/
-│   │   │   ├── ConversationalMic/
-│   │   │   ├── InterviewCard/
-│   │   │   ├── Navbar/
-│   │   │   ├── ProtectedRoute/
-│   │   │   ├── ScoreCard/
-│   │   │   └── VoiceRecorder/
-│   │   │
-│   │   ├── constants/
-│   │   ├── context/
-│   │   ├── pages/
-│   │   │   ├── FeedbackPage/
-│   │   │   ├── HistoryPage/
-│   │   │   ├── HomePage/
-│   │   │   ├── InterviewPage/
-│   │   │   ├── InterviewSetupPage/
-│   │   │   └── LoginPage/
-│   │   │
-│   │   ├── services/
-│   │   ├── App.jsx
-│   │   └── main.jsx
-│   │
-│   ├── index.html
-│   ├── package.json
-│   └── vite.config.js
-│
-├── server/
-│   ├── src/
-│   │   ├── config/
-│   │   ├── constants/
-│   │   ├── controllers/
-│   │   ├── middleware/
-│   │   ├── models/
-│   │   ├── routes/
-│   │   ├── services/
-│   │   │   ├── assemblyai.service.js
-│   │   │   ├── auth.service.js
-│   │   │   ├── gemini.service.js
-│   │   │   ├── history.service.js
-│   │   │   ├── interview.service.js
-│   │   │   ├── murf.service.js
-│   │   │   └── resume.service.js
-│   │   └── utils/
-│   │
-│   ├── server.js
-│   ├── package.json
-│   └── .gitignore
-│
-└── README.md
-
 ⚙️ Installation & Setup
 
 1. Clone the Repository
